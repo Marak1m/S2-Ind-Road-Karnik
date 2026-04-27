@@ -1,0 +1,34 @@
+# Data — pulled by scripts/download_karnik.{sh,py}, never committed
+data/
+*.zip
+*.tif
+*.tiff
+*.SAFE/
+TIF/
+
+
+S2B_MSIL2A_20250307T053649_N0511_R005_T43RCM_20250307T082113.SAFE-20260425T171650Z-3-001.zip
+# Training artefacts
+checkpoints/
+lightning_logs/
+runs/
+wandb/
+*.ckpt
+*.pth
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
